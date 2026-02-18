@@ -42,7 +42,7 @@ const resumeData = {
       id: 1,
       company: "Savanna Sky Lounge & Bar, Jaipur",
       role: "Captain",
-      period: "Feb 2025 - Present", 
+      period: "Oct 2025 - Present", 
       description: "Supervising restaurant service and staff coordination. Ensuring high customer satisfaction and resolving issues. Managing orders, reservations, and overall service quality.",
       tags: ["Team Management", "Service Quality", "Reservations"]
     },
@@ -50,7 +50,7 @@ const resumeData = {
       id: 2,
       company: "Miroh Restaurant, Jaipur",
       role: "Tr. Captain",
-      period: "Aug 2024 - Jan 2025",
+      period: "February 2025 - September 2025",
       description: "Assisted in supervising restaurant operations and staff coordination. Provided excellent customer service and handled guest requests. Managed order taking, billing, and service delivery efficiently. Ensured cleanliness and maintained service quality standards.",
       tags: ["Operations", "Billing", "Guest Service"]
     },
@@ -58,7 +58,7 @@ const resumeData = {
       id: 3,
       company: "Tarkash Rooftop, Jaipur",
       role: "Sr. Steward",
-      period: "Aug 2023 - Jan 2024",
+      period: "Aug 2024 - Jan 2025",
       description: "Worked as Sr. Steward, focusing on growing management skills and personality development.",
       tags: ["Stewardship"]
     },
@@ -66,7 +66,7 @@ const resumeData = {
       id: 4,
       company: "Stella Rooftop & Club, Kota",
       role: "Sr. Steward",
-      period: "2021 - 2023",
+      period: "6 months Experience",
       description: "Worked as a Sr. Steward with full dedication and skill growth.",
       tags: ["Service"]
     },
@@ -74,7 +74,7 @@ const resumeData = {
       id: 5,
       company: "Hotel Surya Plaza, Kota",
       role: "Sr. Steward",
-      period: "2019 (6 Months)",
+      period: "August 2023-January2024 (6 Months Exp.)",
       description: "Gained foundational experience in hospitality service.",
       tags: []
     },
